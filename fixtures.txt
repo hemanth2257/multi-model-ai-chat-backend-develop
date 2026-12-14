@@ -1,0 +1,5 @@
+VALID: Assistant: Hello there
+EMPTY: Assistant: The provider returned an empty response.
+EXCEPTION: Assistant: Request failed: fixture provider failure
+STREAM: Good morning
+INTERRUPTED STREAM: ConnectionError: Stream interrupted during delivery.

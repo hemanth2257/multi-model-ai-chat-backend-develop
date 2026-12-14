@@ -1,0 +1,8 @@
+test_id,requirement,test_case,actual_result,status
+T01,Provider selector,Accept known provider; reject unknown provider,FAIL: inspect sample_outputs/test_run.txt,FAIL
+T02,Credential validation,Missing OpenAI/Gemini keys produce local errors,FAIL: inspect sample_outputs/test_run.txt,FAIL
+T03,Response normalization,Valid and empty text are normalized,FAIL: inspect sample_outputs/test_run.txt,FAIL
+T04,Exception fixture,Provider exception can be caught and reported,FAIL: inspect sample_outputs/test_run.txt,FAIL
+T05,Conversation management,Two conversation histories remain separate,FAIL: inspect sample_outputs/test_run.txt,FAIL
+T06,Async streaming,Three chunks combine into one string,FAIL: inspect sample_outputs/test_run.txt,FAIL
+T07,Interrupted stream,Interrupted stream raises ConnectionError,FAIL: inspect sample_outputs/test_run.txt,FAIL
